@@ -24,8 +24,6 @@ urlpatterns = [
     # path('redirect1/',views.redirect1 , name='redirect1'),
     # path('redirect1/<str:name>/<int:age>', views.redirect1 ,name='redirect'),
     # path('redirect1/<str:name>/<slug:age>', views.redirect1 ,name='redirect'),
-    # path('redirect2/', views.redirect2 , name='redirect2')
+    # path('redirect2/', views.redirect2 , name='redirect2'),
     path('redirect2/<slug:name>/<slug:age>', views.redirect2 ,name='redirect2'),
-
-
 ]
